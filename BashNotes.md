@@ -20,6 +20,9 @@ Relative Path - a file path starting with . that defines the relation to the cur
 	- .. - used with Relative paths to denote the parent directory
 
 ## Git Notes
+- git status - display the status of the repository to the terminal
 - git add <filename> - adds a file and its changes to staging
 - git commit - create a saved state
 	- -m "(message)" - add a PROFESSIONAL commit message
+- git init - initialize git into a directory
+- git clone - clone a repository from anywhere into your local repo
